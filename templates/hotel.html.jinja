@@ -1,0 +1,78 @@
+{% extends "partials/base.jinja" %}
+{% block title %}Hotel Details{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="hotel-detail">
+        {% set hotel_list =  hotels %}
+        {% if hotel_list %}
+            {% set hotel = hotel_list[0] %}
+
+            <div class="top-row">
+                <span class="label">{{ hotel.name }}</span>
+                <span class="label">${{ hotel.price }}</span>
+            </div>
+
+            <!-- Image carousel with arrows -->
+            <div class="image-carousel">
+                <button class="carousel-arrow left-arrow">&#9664;</button>
+                <div class="carousel-image">
+                    <img src="/static/images/deals.jpg"/>
+                </div>
+                <button class="carousel-arrow right-arrow" >&#9654;</button>
+            </div>
+
+            <!-- Description and Reviews -->
+            <div class="description-section">
+                <p>
+                    Experience unparalleled comfort and luxury at {{ hotel.name }}. Nestled in the heart of the city, our hotel offers elegant rooms with modern amenities, exquisite dining options, and exceptional service to make your stay unforgettable.
+                </p>
+                <a href="#" class="reviews-link">Read Reviews &gt;</a>
+            </div>
+
+            <!-- Map Section -->
+            <div class="map-section">
+                <h3>Location</h3>
+                <div class="map-placeholder">
+                    <img src="/static/images/map-image.jpg"  />
+                </div>
+            </div>
+
+
+            <!-- Room Types -->
+            <div class="room-types">
+                <div class="room-type">
+                    <p>Bed & Breakfast</p>
+                    <button class="room-btn">Select</button>
+                </div>
+                <div class="room-type">
+                    <p>All Inclusive</p>
+                    <button class="room-btn">Select</button>
+                </div>
+            </div>
+
+            <!-- Booking Section -->
+            <div class="booking-section">
+                <h3>Book Your Stay</h3>
+                <div class="booking-details">
+                    <div class="booking-left">
+                        <p>{{ hotel.name }}</p>
+                        <p>2 Nights</p>
+                        <p>Package</p>
+                        <p>Total</p>
+                    </div>
+                    <div class="booking-right">
+                        <p>Prices</p>
+                        <p><i class="fas fa-pound-sign"></i> 150.00</p>
+                        <p><i class="fas fa-pound-sign"></i> 300.00</p>
+                        <p><i class="fas fa-pound-sign"></i> 450.00</p>
+                    </div>
+                </div>
+                <a href="confirm-stay.html"><button class="btn-continue">Book Now</button></a>
+            </div>
+        {% endif %}
+
+        <a href="search.html" class="back-link">Back to Search</a>
+    </div>
+</div>
+{% endblock %}

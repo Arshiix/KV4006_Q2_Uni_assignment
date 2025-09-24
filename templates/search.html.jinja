@@ -1,0 +1,46 @@
+{% extends "partials/base.jinja" %}
+{% block title %}Search Results{% endblock %}
+
+{% block content %}
+<div class="container">
+
+    <h2>Display search details</h2>
+
+    <!-- Filter & Sort -->
+    <div >
+        <label>Filter:</label>
+        <select name="location">
+            <option value="">All</option>
+            <option value="Paris">Paris</option>
+            <option value="London">London</option>
+            <option value="Rome">Rome</option>
+            <option value="Barcelona">Barcelona</option>
+        </select>
+
+        <label>Sort:</label>
+        <select name="sort">
+            <option value="default">Default</option>
+            <option value="price_asc">Price Low to High</option>
+            <option value="price_desc">Price High to Low</option>
+        </select>
+    </div>
+<hr>
+
+
+
+    <!-- Hotel Cards -->
+    {% for hotel in hotels %}
+
+        <div class="hotel-card">
+            <img src="{{ hotel.image }}" alt="{{ hotel.name }}" class="hotel-img">
+            <div class="hotel-details">
+                <p><strong>{{ hotel.name }}</strong></p>
+                <p>location: {{ hotel.location }}</p>
+                <p>${{ hotel.price }}</p>
+                <p>Max people {{ hotel.maxPeople }}</p>
+                <a href="hotel.html" class="more-link">More</a>
+            </div>
+        </div>
+    {% endfor %}
+</div>
+{% endblock %}

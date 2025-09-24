@@ -1,0 +1,38 @@
+{% extends "partials/base.jinja" %}
+{% block title %}Edit Booking{% endblock %}
+
+{% block content %}
+<div class="container">
+  <h2>Edit Booking</h2>
+
+  <div class="card">
+    <div>
+      <strong>Booking info</strong><br>
+      Reference number<br>
+      Name
+    </div>
+    <br>
+    <!-- Box inside the card -->
+    <div class="modal-box">
+      <p>
+        You wanting to<br>
+        to change xxxx to xxxxx.<br>
+        Is this correct?
+      </p>
+      <div class="button-group">
+        <a href="confirmation.html" class="btn btn-primary">Yes</a>
+        <a href="Econfirm.html" class="btn btn-primary">No</a>
+      </div>
+    </div>
+
+    <div class="total-cost info-item">
+      <p><strong>Total cost: </strong> <br><i class="fas fa-pound-sign"></i> 350.99</p>
+    </div>
+    <br><br><br>
+    <div class="button-container">
+        <a href="#" class="btn new-booking-btn">Confirm</a>
+    </div>
+  </div>
+</div>
+<br><br><br><br>
+{% endblock %}

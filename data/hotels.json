@@ -1,0 +1,84 @@
+{
+  "hotels": [
+    {
+      "id": "1",
+      "name": "Hotel Blue",
+      "location": "Paris",
+      "price": 120,
+      "maxPeople": 2,
+      "image": "/static/images/hotelforSearch.jpg"
+    },
+    {
+      "id": "2",
+      "name": "City Lodge",
+      "location": "London",
+      "price": 150,
+      "maxPeople": 4,
+      "image": "/static/images/hotelforSearch.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Mountain Escape",
+      "location": "Zermatt",
+      "price": 200,
+      "maxPeople": 3,
+      "image": "/static/images/hotelforSearch.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Beachfront Villa",
+      "location": "Barcelona",
+      "price": 250,
+      "maxPeople": 5,
+      "image": "/static/images/hotelforSearch.jpg"
+    },
+    {
+      "id": "5",
+      "name": "Urban Nest",
+      "location": "Berlin",
+      "price": 100,
+      "maxPeople": 2,
+      "image": "/static/images/hotelforSearch.jpg"
+    },
+    {
+      "id": "6",
+      "name": "The Grand Palace",
+      "location": "Vienna",
+      "price": 300,
+      "maxPeople": 4,
+      "image": "/static/images/hotelforSearch.jpg"
+    },
+    {
+      "id": "7",
+      "name": "Seaside Comfort",
+      "location": "Nice",
+      "price": 180,
+      "maxPeople": 3,
+      "image": "/static/images/hotelforSearch.jpg"
+    },
+    {
+     "id": "8",
+      "name": "Riverside Inn",
+      "location": "Amsterdam",
+      "price": 140,
+      "maxPeople": 2,
+      "image": "/static/images/hotelforSearch.jpg"
+    },
+    {
+      "id": "9",
+      "name": "City Central",
+      "location": "Rome",
+      "price": 160,
+      "maxPeople": 3,
+      "image": "/static/images/hotelforSearch.jpg"
+    },
+    {
+      "id": "10",
+      "name": "Lakeside Lodge",
+      "location": "Geneva",
+      "price": 220,
+      "maxPeople": 4,
+      "image": "/static/images/hotelforSearch.jpg"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{% extends "partials/base.jinja" %}
+{% block title %}Manage Booking{% endblock %}
+
+{% block content %}
+<div class="container manage-booking-container">
+    <h2>Manage Booking</h2>
+
+
+
+    <div class="booking-form-box">
+        <p class="form-instruction">Please enter:</p>
+
+        <form action="manage-edit.html" method="GET">
+            <label for="booking-ref">Booking Reference Number:</label>
+            <input type="text" id="booking-ref" name="booking_ref" required>
+
+            <label for="surname">Surname:</label>
+            <input type="text" id="surname" name="surname" required>
+
+            <button type="submit" class="enter-btn">Enter</button>
+        </form>
+    </div>
+</div>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+{% endblock %}

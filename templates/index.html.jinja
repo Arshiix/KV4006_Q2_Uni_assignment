@@ -1,0 +1,51 @@
+{% extends "partials/base.jinja" %}
+{% block title %}Hotel Booking - Home{% endblock %}
+
+{% block content %}
+<div class="container">
+
+<br>
+    <!-- Search Form -->
+    <div class="search-form">
+        <form method="GET" action="search.html">
+            <input type="text" name="place" placeholder="Enter place" required>
+            <input type="text" name="dates" placeholder="Dates" required>
+            <input type="number" name="people" placeholder="No. of ppl" min="1" required>
+            <button type="submit"><i class="fas fa-search"></i></button>
+        </form>
+    </div>
+
+<br>
+    <!-- Rooms Section -->
+    <div class="section">
+        <img src="/static/images/roomIndex.jpg" alt="Room Image" class="section-img">
+        <div class="section-text">
+            <h3>Take a look at our rooms</h3>
+            <p>You can find the coziest rooms all over the world</p>
+            <a href="about.html#image-section">View photos ></a>
+        </div>
+    </div>
+<br>
+    <!-- Locations Section -->
+    <div class="section">
+        <img src="/static/images/locIcon.jpg" alt="Location Image" class="section-img">
+        <div class="section-text">
+            <h3>Our Locations</h3>
+            <p>We are proud to serve where ever we can.</p>
+            <a href="about.html#locations-section">View list ></a>
+        </div>
+    </div>
+<br>
+    <!-- Food and Drink Section -->
+    <div class="section">
+        <img src="/static/images/food.jpg" alt="Food and Drink Image" class="section-img">
+        <div class="section-text">
+            <h3>Food and drink</h3>
+            <p>We have the finest ingredients and top chefs. </p>
+            <a href="about.html#food-section">View more ></a>
+        </div>
+    </div>
+    <br><br><br>
+
+</div>
+{% endblock %}

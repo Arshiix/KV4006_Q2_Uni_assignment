@@ -1,0 +1,196 @@
+:root {
+  --primary: #007bff;
+  --dark: #333;
+  --gray: #444;
+  --light-gray: #ccc;
+  --bg-light: #f5f5f5;
+  --border-light: #e0e0e0;
+  --btn-blue: #4a90e2;
+  --btn-hover: #357ABD;
+}
+
+/* Base */
+body { font-family: Arial, sans-serif; margin: 0; }
+.container, .manage-booking-container { width: 90%; max-width: 1000px; margin: 0 auto; padding: 20px; }
+.manage-booking-container { max-width: 500px; padding-top: 30px; }
+
+/* Navigation */
+.top-nav ul { display: flex; background: var(--bg-light); padding: 8px 12px; margin: 0 8px; border-bottom: 2px solid var(--dark); list-style: none; }
+.top-nav li { flex: 1; text-align: center; padding: 6px 0; border-left: 1px solid var(--dark); }
+.top-nav li:first-child { border-left: none; }
+.top-nav a { text-decoration: none; color: var(--dark); font-weight: bold; font-size: 1.05em; display: block; }
+.top-nav img { width: 28px; height: 28px; }
+
+/* Common Section Styles */
+.section, .about-section, .food-section, .rooms-section, .locations-section { margin: 20px 0; }
+.section { display: flex; gap: 20px; border-bottom: 1px solid var(--border-light); padding-bottom: 20px; }
+.section img, .food-layout img, .deal-img { width: 120px; height: 100px; background: #ddd; object-fit: cover; }
+.section-text, .about-section p, .food-section p, .rooms-section p, .locations-section p { font-size: 14px; color: var(--gray); }
+.section-text h3, .about-section h2, .food-section h2, .rooms-section h2, .locations-section h2, .search-results h4, .hotel-detail .map-section h3, .hotel-detail .booking-section h3 { font-size: 18px; font-weight: bold; color: var(--dark); margin: 0 0 10px; }
+
+/* Form Styles */
+.search-form form, .booking-form form, .booking-form-box { display: flex; gap: 10px; margin: 10px 0; }
+.search-form form { overflow-x: auto; }
+.booking-form-box { flex-direction: column; border: 2px solid var(--gray); padding: 20px; border-radius: 6px; background: #fff; }
+.search-form input[type="text"], .search-form input[type="number"], .booking-form input, .card-details input, .booking-info input, .booking-form-box input[type="text"] { padding: 12px; border: 1px solid var(--light-gray); border-radius: 6px; font-size: 14px; width: 100%; box-sizing: border-box; }
+.booking-form-box input[type="text"] { padding: 8px; margin: 4px 0 12px; border-color: #aaa; border-radius: 4px; }
+.search-form button, .payment-button, .book-now-btn, .btn-continue, .hotel-detail .room-btn, .enter-btn { padding: 12px 20px; background: var(--btn-blue); color: #fff; border: none; border-radius: 6px; font-size: 16px; cursor: pointer; }
+.enter-btn { padding: 10px; width: 100%; }
+.search-form button:hover, .payment-button:hover, .book-now-btn:hover, .btn-continue:hover, .hotel-detail .room-btn:hover, .enter-btn:hover { background: var(--btn-hover); }
+.form-instruction, .booking-form-box label { font-weight: bold; }
+.form-instruction { margin-bottom: 15px; }
+.booking-form-box label { display: block; margin-top: 10px; }
+
+/* About */
+.about-section { text-align: center; padding: 40px 20px; }
+.about-section h2 { font-size: 28px; }
+.about-section img { width: 100%; max-width: 700px; height: auto; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+.about-section p { max-width: 700px; margin: 20px auto 0; line-height: 1.6; }
+
+/* Food */
+.food-layout { display: flex; gap: 15px; margin-bottom: 10px; }
+.food-section p { text-align: center; line-height: 1.5; }
+
+/* Rooms */
+.rooms-section { text-align: center; }
+.room-image-container { display: flex; justify-content: center; max-width: 700px; margin: 20px auto; }
+.room-image-container img { width: 100%; height: auto; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.1); }
+
+/* Locations */
+.scroll-btn { margin: 10px 0; padding: 10px 20px; border: 1px solid var(--dark); background: #fff; cursor: pointer; font-size: 14px; }
+
+/* Search Results */
+.search-controls { display: flex; justify-content: space-between; margin: 10px 0; }
+.search-controls button, .close-btn { border: none; background: none; font-size: 14px; cursor: pointer; }
+.hotel-card { display: flex; border-bottom: 1px solid var(--border-light); padding: 10px 0; }
+.hotel-img { width: 80px; height: 80px; background: #eee; margin-right: 15px; }
+.more-link, .hotel-detail .reviews-link, .hotel-detail .back-link { color: var(--primary); font-size: 14px; text-decoration: none; }
+.more-link:hover, .hotel-detail .reviews-link:hover, .hotel-detail .back-link:hover { text-decoration: underline; }
+
+/* Hotel Detail */
+.hotel-detail { max-width: 600px; margin: 0 auto; }
+.top-row, .hotel-detail .content-row, .hotel-detail .booking-details { display: flex; justify-content: space-between; margin-bottom: 8px; }
+.top-row .label, .hotel-details p, .hotel-detail .description-section, .hotel-detail .room-type { font-size: 14px; color: var(--gray); }
+.hotel-detail h2 { font-size: 24px; color: #222; }
+.hotel-detail .price { font-size: 18px; color: #666; }
+.hotel-detail .image-carousel { position: relative; width: 100%; height: 200px; background: var(--light-gray); margin-bottom: 8px; display: flex; justify-content: center; }
+.hotel-detail .image-carousel img { max-width: 100%; max-height: 100%; object-fit: cover; border-radius: 4px; }
+.hotel-detail .carousel-arrow { position: absolute; top: 50%; width: 32px; height: 40px; border: none; font-size: 28px; color: var(--dark); cursor: pointer; transform: translateY(-50%); }
+.hotel-detail .carousel-arrow:hover { color: var(--primary); }
+.left-arrow { left: 0; }
+.right-arrow { right: 0; }
+.hotel-detail .map-placeholder { width: 100%; height: 150px; background: #ddd; border-radius: 4px; }
+.hotel-detail .room-types { display: flex; gap: 16px; margin-bottom: 16px; }
+.hotel-detail .room-type, .hotel-detail .booking-section, .booking-form, .booking-info { border: 1px solid var(--dark); border-radius: 4px; padding: 12px; }
+.hotel-detail .booking-left, .hotel-detail .booking-right { display: flex; flex-direction: column; gap: 6px; }
+.hotel-detail .booking-right { text-align: right; }
+
+/* Booking Form */
+.booking-form { margin: 40px auto; max-width: 500px; background: #f9f9f9; }
+.booking-form h2 { text-align: center; font-size: 22px; }
+.booking-form form { flex-direction: column; gap: 15px; }
+.booking-form input::placeholder { color: #888; }
+
+/* Payment Method */
+.payment-options, .split-inputs { display: flex; gap: 10px; }
+.payment-button { background: #555; }
+.payment-button:hover { background: #444; }
+
+/* Booking Success */
+.success-image { text-align: center; margin-bottom: 20px; }
+.success-img { width: 100%; max-width: 400px; height: auto; border: 1px solid var(--light-gray); }
+.booking-info h3 { font-size: 18px; font-weight: bold; }
+.booking-info .total-cost { font-weight: bold; color: var(--dark); }
+
+/* Hottest Deals */
+.deals-list { display: flex; flex-direction: column; gap: 20px; }
+.deal-item { display: flex; align-items: center; gap: 15px; border-bottom: 1px solid var(--border-light); padding-bottom: 15px; }
+.deal-text h3 { font-size: 18px; font-weight: bold; }
+.deal-text p { font-size: 14px; color: var(--gray); }
+
+/* Booking Confirmation */
+.booking-confirmation { border: 1px solid var(--light-gray); padding: 20px; text-align: left; }
+.booking-confirmation h2 { margin-bottom: 20px; text-align: center; }
+.info-item { padding: 10px 0; border-bottom: 1px solid var(--light-gray); }
+.info-item:last-child { border-bottom: none; }
+.dates, .people, .package { display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-start; }
+.dates p, .people p, .package p { margin: 5px 0; }
+.dates a.edit-link, .people a.edit-link, .package a.edit-link { margin-top: 5px; }
+.total-cost { margin-top: 20px; font-weight: bold; }
+
+/* Manage Booking */
+.container { max-width: 400px; margin-top: 1rem; }
+.card { border: 1px solid #000; padding: 1rem; }
+.booking-info { margin-bottom: 1rem; }
+.modal-box { border: 2px solid #000; padding: 2rem 1.5rem; margin-bottom: 1rem; text-align: center; font-size: 1.1rem; min-height: 180px; }
+.modal-box p { margin-bottom: 1.5rem; }
+.button-group, .action-buttons { display: flex; gap: 1rem; justify-content: center; }
+.btn { padding: 0.6rem 2rem; text-decoration: none; border-radius: 4px; flex: 1; text-align: center; font-size: 1.1rem; cursor: pointer; }
+.btn-primary, .action-buttons a { background: #007BFF; color: #fff; }
+.btn-secondary { background: #6c757d; color: #fff; }
+.action-buttons a { padding: 0.8rem; border-radius: 6px; font-size: 1rem; text-decoration: none; flex: 1; text-align: center; }
+
+/* New Button Styles for Booking Confirmation */
+.button-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+.cancel-btn, .change-btn {
+  padding: 10px 20px;
+  background-color: #0056b3; /* Blue background */
+  color: #ffffff; /* White text */
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.cancel-btn:hover, .change-btn:hover {
+  background-color: #003d80; /* Darker blue on hover */
+}
+.btn.cancel-btn, .btn.change-btn {
+  background-color: #0056b3; /* Ensure btn class doesn't override */
+  color: #ffffff; /* White text */
+}
+.btn.cancel-btn:hover, .btn.change-btn:hover {
+  background-color: #003d80; /* Ensure hover state */
+}
+
+/* New Styles for Cancellation Page */
+.cancellation-message {
+  text-align: center;
+  margin: 20px 0;
+}
+.new-booking-btn {
+  padding: 10px 20px;
+  background-color: #0056b3; /* Blue background */
+  color: #ffffff; /* White text */
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+  max-width: 300px;
+}
+.new-booking-btn:hover {
+  background-color: #003d80; /* Darker blue on hover */
+}
+.btn.new-booking-btn {
+  background-color: #0056b3; /* Ensure btn class doesn't override */
+  color: #ffffff; /* White text */
+}
+.btn.new-booking-btn:hover {
+  background-color: #003d80; /* Ensure hover state */
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+  .search-form form, .payment-options, .split-inputs, .section, .food-layout, .room-image-container, .deal-item { flex-direction: column; }
+  .search-form input, .search-form button, .card-details input, .continue-btn, .booking-info input, .success-img, .section-text, .food-layout { width: 100%; }
+  .food-layout { gap: 10px; }
+  .deal-img { width: 80%; max-width: 150px; }
+  .deal-item { text-align: center; }
+  .cancellation-message { font-size: 14px; }
+  .new-booking-btn { width: 100%; }
+}

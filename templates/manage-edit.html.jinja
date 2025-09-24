@@ -1,0 +1,39 @@
+{% extends "partials/base.jinja" %}
+{% block title %}Booking Confirmation{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h2>Manage Booking</h2>
+    <div class="booking-confirmation">
+
+        <div class="dates info-item">
+            <h3>Booking Info</h3>
+            <p><strong>Reference number: </strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 98731</p>
+            <p><strong>Name: </strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Nick</p>
+            <p><strong >Address: </strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Newcastle Center</p>
+        </div>
+            <div class="dates info-item">
+                <p><strong >Check In: </strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3:00 PM</p>
+                <p><strong>Check Out: </strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9:00 PM</p>
+                <p><strong>No. of Nights: </strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4</p>
+
+            </div>
+            <div class="people info-item">
+                <p><strong>No. of People:</strong></p>
+
+            </div>
+            <div class="package info-item">
+                <p><strong>B&B or All inclusive:</strong></p>
+
+            </div>
+            <div class="total-cost info-item">
+                <p><strong>Total cost: </strong> <br><i class="fas fa-pound-sign"></i> 219.99</p>
+            </div>
+        </div>
+        <div class="button-container">
+            <a href="modal.html" class="btn cancel-btn">Cancel</a>
+            <a href="edit.html" class="btn change-btn">Edit Booking</a>
+        </div>
+    </div>
+<br><br><br><br>
+{% endblock %}

@@ -1,0 +1,25 @@
+{% extends "partials/base.jinja" %}
+{% block title %}Hotel Booking - Manage Booking{% endblock %}
+
+{% block content %}
+<div class="container">
+
+
+
+    <br><br>
+
+    <!-- Booking Form -->
+    <div class="booking-form">
+        <h2>Enter Details</h2>
+        <form method="GET" action="payment.html">
+            <input type="text" name="name" placeholder="Enter Name*" required>
+            <input type="text" name="address" placeholder="Enter Address*" required>
+            <input type="email" name="email" placeholder="Enter Email Address*" required>
+            <input type="tel" name="mobile" placeholder="Enter Mobile Number*" required>
+            <button type="submit" class="btn-continue">Continue</button>
+        </form>
+    </div>
+
+</div>
+<br><br><br><br><br><br><br><br><br><br>
+{% endblock %}

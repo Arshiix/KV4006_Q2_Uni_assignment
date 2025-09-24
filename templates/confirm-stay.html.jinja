@@ -1,0 +1,38 @@
+{% extends "partials/base.jinja" %}
+{% block title %}Confirm Booking{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h2>Confirm Booking</h2>
+    <div class="booking-confirmation">
+
+        <div class="dates info-item">
+            <h3>Booking Info</h3>
+            <p><strong>Reference number: </strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 98739</p>
+            <p><strong>Name: </strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {{PERSON}}</p>
+            <p><strong >Address: </strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; {{ Address }}</p>
+        </div>
+            <div class="dates info-item">
+                <p><strong >Check In: </strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3:00 PM</p>
+                <p><strong>Check Out: </strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9:00 PM</p>
+                <p><strong>No. of Nights: </strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4</p>
+
+            </div>
+            <div class="people info-item">
+                <p><strong>No. of People:</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5</p>
+
+            </div>
+            <div class="package info-item">
+                <p><strong>B&B or All inclusive:</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;B&B</p>
+
+            </div>
+            <div class="total-cost info-item">
+                <p><strong>Total cost: </strong> <br><i class="fas fa-pound-sign"></i>{{ Cost }}</p>
+            </div>
+        </div>
+        <div class="button-container">
+            <a href="details.html" class="btn new-booking-btn">Continue</a>
+        </div>
+    </div>
+<br><br><br><br>
+{% endblock %}

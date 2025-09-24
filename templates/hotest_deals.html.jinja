@@ -1,0 +1,22 @@
+{% extends "partials/base.jinja" %}
+{% block title %}Hotel Booking - Hottest Deals{% endblock %}
+
+{% block content %}
+<div class="container">
+
+    <h2>Hottest Deals</h2>
+
+    <!-- Hotel Cards -->
+    {% for deal in deals %}
+        <div class="hotel-card">
+            <img src="{{ deal.image }}" alt="{{ deal.name }}" class="hotel-img">
+            <div class="deal-details">
+                <p><strong>{{ deal.name }}</strong></p>
+                <p>{{ deal.description }}</p>
+                <a href="hotel.html" class="more-link">book now</a>
+            </div>
+        </div>
+    {% endfor %}
+
+</div>
+{% endblock %}

@@ -1,0 +1,58 @@
+{% extends "partials/base.jinja" %}
+{% block title %}About Us - Hotel{% endblock %}
+
+{% block content %}
+<div class="container">
+
+    <!-- About Us Section -->
+    <section class="about-section" id="about">
+        <div class="about-header">
+            <h2>About Us</h2>
+            <img src="/static/images/aboutusTop.jpg" alt="Hotel exterior with guests">
+        </div>
+        <p>
+            Welcome to our hotel app. We have been serving guests with exceptional hospitality for over centuries , creating memorable stays through best service, style, and convenience.
+        </p>
+    </section>
+
+
+    <!-- Food and Drink Section -->
+    <section class="food-section" id="food-section">
+        <h2>Food and Drink</h2>
+        <br>
+        <div class="food-layout">
+            <img src="/static/images/foodhotelfactory.jpg" alt="Dining experience at hotel">
+            <p>Enjoy a curated dining experience with international and local cuisine, handcrafted cocktails, we give you drugs too.</p>
+        </div>
+        <p>From breakfast buffets to late night bites, our kitchen is open to satisfy cravings throughout your stay. Vegetarian, vegan, and allergy friendly options always available.</p>
+    </section>
+
+<!-- Our Rooms Section -->
+    <section class="rooms-section" id="image-section">
+        <h2>Our Rooms</h2>
+        <div class="room-image-container no-arrows">
+            <img src="/static/images/insideroom.jpg" alt="Spacious hotel room">
+        </div>
+        <p>
+            Our rooms combine elegance with modern comfort featuring plush bedding, fast Wi-Fi, and beautiful views. Whether you're here for work or relaxation, you'll feel right at home.
+        </p>
+    </section>
+
+
+    <!-- Our Locations Section -->
+    <section class="locations-section" id="locations-section">
+        <h2>Our Locations</h2>
+        <p>We are proud to be located in:</p>
+        <ul>
+            <li>New York City</li>
+            <li>Los Angeles</li>
+            <p>....</p>
+        </ul>
+        <div class="center-button">
+            <button class="scroll-btn">Click to scroll</button>
+        </div>
+        <p>Wherever your travels take you, you will find the same exceptional experience.</p>
+    </section>
+
+</div>
+{% endblock %}

@@ -1,0 +1,19 @@
+{
+    "PERSON": "Jack",
+    "Address": "125 Fenham Hall Drive",
+    "Cost": "125.99",
+    "booking": [
+        {
+            "refrence": "1",
+            "name": "Alex",
+            "address": "123 Messina Avenue",
+            "checkin": "3",
+            "checkout": "9",
+            "noOf nights": "2",
+            "people": "4",
+            "Type": "All inclusive",
+            "Total": "50"
+
+        }
+    ]
+}

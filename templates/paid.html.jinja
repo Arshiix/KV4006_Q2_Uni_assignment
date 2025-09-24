@@ -1,0 +1,36 @@
+{% extends "partials/base.jinja" %}
+{% block title %}Hotel Booking - Booking Success{% endblock %}
+
+{% block content %}
+<div class="container">
+    <br>
+    <h2>Booking Successfull!</h2>
+    <br>
+
+    <!-- Success Image  -->
+    <div class="success-image">
+        <img src="path/to/success-placeholder.jpg" alt="Success Image" class="success-img">
+    </div>
+    <br>
+
+    <!-- Booking Info Section -->
+    <div class="booking-info">
+        <h3>Booking info</h3>
+        <p><strong>Reference number</strong></p>
+        <p><strong>Name</strong></p>
+        <p><strong>Address</strong></p>
+        <input type="text" placeholder="Address" disabled>
+        <p><strong>Check In:</strong></p>
+        <p><strong>Check Out:</strong></p>
+        <p><strong>No. of Nights:</strong></p>
+        <input type="text" placeholder="2" disabled>
+        <p><strong>No. of People:</strong></p>
+        <input type="text" placeholder="4" disabled>
+        <p><strong>B&B or All inclusive</strong></p>
+        <input type="text" placeholder="All inclusive" disabled>
+        <p><strong>Total cost:</strong></p>
+        <p>£99.99</p>
+    </div>
+    <br><br><br>
+</div>
+{% endblock %}

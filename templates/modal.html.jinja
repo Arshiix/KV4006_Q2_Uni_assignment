@@ -1,0 +1,39 @@
+{% extends "partials/base.jinja" %}
+{% block title %}Manage Booking{% endblock %}
+
+{% block content %}
+<div class="container">
+  <h2>Manage Booking</h2>
+
+  <div class="card">
+    <div>
+      <strong>Booking info</strong><br>
+      Reference number<br>
+      Name
+    </div>
+    <br>
+    <!-- Modal box inside the card -->
+    <div class="modal-box">
+      <p>
+        Are you sure you would like<br>
+        to cancel your stay<br>
+        at Blue hotel on 12/10/2025?
+      </p>
+      <div class="button-group">
+        <a href="cancel.html" class="btn btn-primary">Yes</a>
+        <a href="manage-edit.html" class="btn btn-primary">No</a>
+      </div>
+    </div>
+
+    <div class="total-cost info-item">
+      <p><strong>Total cost: </strong> <br><i class="fas fa-pound-sign"></i> 219.99</p>
+    </div>
+    <br><br><br>
+    <div class="action-buttons">
+      <a href="modal.html" class="btn btn-primary">Cancel</a>
+      <a href="manage-edit.html" class="btn btn-primary">Edit Booking</a>
+    </div>
+  </div>
+</div>
+<br><br><br><br><br>
+{% endblock %}
